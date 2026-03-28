@@ -5,5 +5,5 @@ It only works on Unix based system: MacOS and Linux distributions
 To proceed, open a terminal and run the following commands (Copy, Paste and press Enter):
 
 ```cmd
-mkdir zaq && cd zaq && wget https://raw.githubusercontent.com/www-zaq-ai/zaq/refs/heads/main/zaq-local.sh && ./zaq-local.sh
+mkdir zaq && cd zaq && curl -O https://raw.githubusercontent.com/www-zaq-ai/zaq/refs/heads/main/zaq-local.sh && chmod +x zaq-local.sh && ./zaq-local.sh
 ```
