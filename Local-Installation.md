@@ -7,3 +7,10 @@ To proceed, open a terminal and run the following commands (Copy, Paste and pres
 ```cmd
 mkdir zaq && cd zaq && curl -O https://raw.githubusercontent.com/www-zaq-ai/zaq/refs/heads/main/zaq-local.sh && chmod +x zaq-local.sh && ./zaq-local.sh
 ```
+Once running, you can open http://localhost:4000 on your browser
+
+### commands
+Stop displaying logs: `Ctrl+C` (the app will keep running on the background).  
+Stop the application: First, stop displaying logs then type `docker compose stop`
+
+To display logs again or restart a stopped application: Go into the Zaq folder created (if you left it) and run `./zaq-local.sh` again
