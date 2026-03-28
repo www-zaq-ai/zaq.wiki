@@ -4,7 +4,8 @@ A local installation is not meant to be used in a live environment, this is mean
 - MacOS / Unix based operating system
 - Docker Desktop (underlying use of `docker` and `docker compose` commands)
 
-To proceed, open a terminal and run the following commands (Copy, Paste and press Enter):
+### Start
+Open a terminal and run the following (Copy, Paste and press Enter):
 
 ```cmd
 mkdir zaq && cd zaq && curl -O https://raw.githubusercontent.com/www-zaq-ai/zaq/refs/heads/main/zaq-local.sh && chmod +x zaq-local.sh && ./zaq-local.sh
@@ -13,7 +14,7 @@ mkdir zaq && cd zaq && curl -O https://raw.githubusercontent.com/www-zaq-ai/zaq/
 #### what it does
 - Creates a folder named `zaq`
 - Move into that folder
-- Download the installer script
+- Download the [installer script](https://raw.githubusercontent.com/www-zaq-ai/zaq/refs/heads/main/zaq-local.sh)
 - Makes it executable
 - Runs the script
 
