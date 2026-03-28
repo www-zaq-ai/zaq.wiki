@@ -27,4 +27,10 @@ Once the app is running, you can open http://localhost:4000 on your browser
 | _Stop the application_ | `docker compose stop` | Stop displaying logs first |  
 | _Display logs again (restart if stopped)_ | `./zaq-local.sh` | Do it inside the `zaq` folder created |
 
+### How to update
+If your version of Zaq (locate it at the bottom of the left sidebar) is lower than the most recent release, you can update it easily:   
+Go inside the zaq folder and run `docker compose pull`
+
+⚠️ make sure to restart the application after that to run the last version
+
 **Spotted a problem?** Open an issue in Github
