@@ -20,8 +20,11 @@ mkdir zaq && cd zaq && curl -O https://raw.githubusercontent.com/www-zaq-ai/zaq/
 
 Once the app is running, you can open http://localhost:4000 on your browser
 
-### Commands
-Stop displaying logs: `Ctrl+C` (the app will keep running on the background).  
-Stop the application: First, stop displaying logs then type `docker compose stop`
+### Supported commands
+| Action | Command | Note |
+| ------ | ------- | ---- |
+|_Stop displaying logs_ | Keyboard: Ctrl+C | the app will keep running on the background |  
+| _Stop the application_ | `docker compose stop` | Stop displaying logs first |  
+| _Display logs again (restart if stopped)_ | `./zaq-local.sh` | Do it inside the `zaq` folder created |
 
-To display logs again or restart a stopped application: Go into the Zaq folder created (if you left it) and run `./zaq-local.sh` again
+**Spotted a problem?** Open an issue in Github
