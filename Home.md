@@ -1,8 +1,8 @@
 # Enterprise AI Enablement with Full Control
 
-Zaq OSS is a free, self-hosted platform that enables organizations to securely connect their employees, data, and tools to custom AI agents—without vendor lock-in or reliance on closed ecosystems.
+Zaq OSS is a free, self-hosted platform that provides a secure foundation for deploying autonomous AI agents and agentic workflows with full control over their behavior, permissions, and decision boundaries
 
-It provides a controlled foundation for deploying AI across the enterprise, with full governance over data access, model usage, and internal policies.
+It enables organizations to securely connect their employees, data, and tools to custom AI agents—without vendor lock-in or reliance on closed ecosystems.
 
 ### Why Open Source ?
 We believe open communities build great software.  
@@ -24,9 +24,9 @@ ___
 Zaq OSS allows you to operationalize AI while maintaining full control over your infrastructure and data.
 * Self-hosted deployment (on-premise or private cloud)
 * Compatibility with any AI model (open-source or external APIs)
-* Fine-grained access control and internal policy enforcement
+* Fine-grained access control and real-time policy enforcement across all agent actions, tool usage, and workflow execution
 
-This ensures alignment with enterprise security standards and regulatory requirements.
+Zaq OSS enforces security not only at the data level, but also at the agent execution layer, ensuring that every step in an AI-driven workflow complies with company-defined policies.
 
 ## Grounded and Traceable AI Responses
 
@@ -34,6 +34,8 @@ All AI-generated outputs are strictly tied to your internal data sources.
 * Answers are linked to their originating documents
 * Reduces hallucinations in operational contexts
 * Enables auditability for compliance and internal review
+* Full trace of agent decisions, tool calls, and workflow steps
+* Visibility into why and how actions were taken, not just final outputs
 
 This is critical for building trust in AI-assisted decision-making.
 
