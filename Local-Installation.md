@@ -29,8 +29,6 @@ Once the app is running, you can open http://localhost:4000 on your browser
 
 ### How to update
 If your version of Zaq (locate it at the bottom of the left sidebar) is lower than the most recent release, you can update it easily:   
-Go inside the zaq folder and run `docker compose pull`
-
-⚠️ make sure to restart the application after that to run the last version
+Go inside the zaq folder and run `./zaq-local.sh update`
 
 **Spotted a problem?** Open an issue in Github
